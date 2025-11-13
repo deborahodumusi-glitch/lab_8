@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Plot 1 - Phone Time, Rest Level, and Sleep Duration</title>
+    <script src="d3.min.js"></script>
+</head>
+<body>
+    <div id="container" style="margin: 0 auto">
+        <h1 style="text-align:center">Does Evening Phone Time vs. Rest Level Change based on Sleep Duration?</h1>
+        <p style="text-align: left; max-width: 700px; margin: 10px auto;">
+            <strong>Hypothesis:</strong> As my Evening Phone Use increases, my Morning Rest Level decreases. Extension: This negative relationship is 
+            less severe when my Total Sleep Duration (circle radius) is longer.
+        </p>
+        <div id="canvas"></div>
+        <p style="text-align: left; max-width: 700px; margin: 10px auto;">
+            <strong>Plot Explanation:</strong> This scatterplot tests my main hypothesis and 
+            uses a third factor, Sleep Duration, to encode the radius of the circles. Larger circles represent longer sleep. I used Array.sort() 
+            on the data set based on the `sleepDuration` property to ensure that the smallest circles are drawn first, preventing 
+            them from being hidden by larger 
+            circles drawn later. This technique is essential for making radius-encoded plots readable.
+        </p>
+    </div>
+</body>
+<script src="main.js"></script> 
+</html>
